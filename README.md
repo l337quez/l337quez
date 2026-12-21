@@ -10,8 +10,9 @@
 <img align="right" alt="GIF" src="https://github.com/darshan-jain/darshan-jain/blob/master/rick.gif" />
 
 ### I am Ronal Forero
-- Full-stack developer and open source enthusiast.
 - Electronic engineer.
+- Full-stack developer and open source enthusiast.
+- Mobile developer (Kotlin / Android), exploring **Kotlin Multiplatform (KMP)** for cross-platform & iOS apps.
 - Devops.
 - I love contributing to open source projects and sharing.
 
