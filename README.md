@@ -81,7 +81,7 @@ Here are some ideas to get you started:
     </td>
     <td>
       <strong><a href="https://github.com/l337quez/nest-swagger-zen" target="_blank" rel="noopener noreferrer">nest-swagger-zen</a></strong>
-      <sub> · Open Source</sub>
+      <sub> · Open Source · <i>Creado el 5 de diciembre de 2025</i></sub>
       <br />
       Herramienta/librería open source para el ecosistema NestJS y documentación Swagger.
       <br />
