@@ -19,11 +19,29 @@
 
 ⭐️ From [L337quez](https://github.com/l337quez)
 
+
+## IA SKILLS
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=angular,react,nestjs,aws,js,ts,py,kotlin" alt="Languages & Frameworks" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=nodejs,django,linux,nginx,redis,mongodb,cassandra" alt="Backend & DevOps" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge" alt="OpenRouter" />
+  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-412991?style=for-the-badge" alt="MCP" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 </p>
+
+
+  <br>
+
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,django,fastapi,angular,react,aws,js,ts,py,kotlin,androidstudio" alt="Languages & Frameworks" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=linux,nginx,redis,mongodb,cassandra" alt="Backend & DevOps" />
+</p>
+
 <!--
 ### Electronic engineer
 
