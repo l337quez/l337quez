@@ -80,7 +80,7 @@ Here are some ideas to get you started:
       <br />
       Herramienta de escritorio multiplataforma (Python, PySide6 y Mongita) orientada a ingenieros backend y DevOps. Centraliza credenciales, URLs y comandos con terminal integrada, listas TODO, notas en Markdown y diagramas interactivos basados en nodos.
       <br />
-      <sub>Explora el proyecto en <a href="https://github.com/l337quez/GNU-MAU" target="_blank" rel="noopener noreferrer"><code>l337quez.github.io/GNU-MAU</code></a></sub>
+      <sub>Explora el proyecto en <a href="https://github.com/l337quez/GNU-MAU" target="_blank" rel="noopener noreferrer"><code>l337quez/GNU-MAU</code></a></sub>
     </td>
   </tr>
 </table>
