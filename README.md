@@ -66,7 +66,7 @@ Here are some ideas to get you started:
 ## Open source Projects
 <table>
   <tr>
-    <td align="center" valign="top" width="76">
+    <td align="center" valign="middle" width="96">
       <a href="https://l337quez.github.io/GNU-MAU/" target="_blank" rel="noopener noreferrer">
         <img src="https://l337quez.github.io/GNU-MAU/assets/mau-logo-alpha.png" width="56" alt="GNU MAU Logo" />
       </a>
@@ -78,6 +78,21 @@ Here are some ideas to get you started:
       Herramienta de escritorio multiplataforma (Python, PySide6 y Mongita) orientada a ingenieros backend y DevOps. Centraliza credenciales, URLs y comandos con terminal integrada, listas TODO, notas en Markdown y diagramas interactivos basados en nodos.
       <br />
       <sub>Explora el proyecto en <a href="https://github.com/l337quez/GNU-MAU" target="_blank" rel="noopener noreferrer"><code>l337quez/GNU-MAU</code></a></sub>
+    </td>
+  </tr>
+<tr>
+    <td align="center" valign="middle" width="136">
+      <a href="https://github.com/l337quez/nest-swagger-zen" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/l337quez/nest-swagger-zen/main/assets/logo.webp" width="120" alt="nest-swagger-zen Logo" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/l337quez/nest-swagger-zen" target="_blank" rel="noopener noreferrer">nest-swagger-zen</a></strong>
+      <sub> · Open Source</sub>
+      <br />
+      Herramienta/librería open source para el ecosistema NestJS y documentación Swagger.
+      <br />
+      <sub>Explora el proyecto en <a href="https://github.com/l337quez/nest-swagger-zen" target="_blank" rel="noopener noreferrer"><code>l337quez/nest-swagger-zen</code></a></sub>
     </td>
   </tr>
 </table>
