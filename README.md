@@ -66,9 +66,9 @@ Here are some ideas to get you started:
     </td>
     <td>
       <strong><a href="https://l337quez.github.io/GNU-MAU/" target="_blank" rel="noopener noreferrer">GNU Mau</a></strong>
-      <sub> · Multipurpose Automation Utility · <i>Creado el 3 de enero de 2024</i></sub>
+      <sub> · GPL V3 · <i>Creado el 3 de enero de 2024</i></sub>
       <br />
-      Herramienta de escritorio multiplataforma (Python, PySide6 y Mongita) orientada a ingenieros backend y DevOps. Centraliza credenciales, URLs y comandos con terminal integrada, listas TODO, notas en Markdown y diagramas interactivos basados en nodos.
+Multipurpose Automation Utility · Es una Herramienta de escritorio 100% local (Linux/Windows) en Python, PySide6 y Mongita. Reúne comandos, URLs y datos rápidos por proyecto, tareas Kanban, notas, un Baúl Markdown, diagramas/mapas mentales y recordatorios, además de CLI y un servidor MCP local (stdio) para agentes de IA.
       <br />
       <sub>Explora el proyecto en <a href="https://github.com/l337quez/GNU-MAU" target="_blank" rel="noopener noreferrer"><code>l337quez/GNU-MAU</code></a></sub>
     </td>
@@ -81,7 +81,7 @@ Here are some ideas to get you started:
     </td>
     <td>
       <strong><a href="https://github.com/l337quez/nest-swagger-zen" target="_blank" rel="noopener noreferrer">nest-swagger-zen</a></strong>
-      <sub> · Open Source · <i>Creado el 5 de diciembre de 2025</i></sub>
+      <sub> · ISC · <i>Creado el 5 de diciembre de 2025</i></sub>
       <br />
       Herramienta/librería open source para el ecosistema NestJS y documentación Swagger.
       <br />
