@@ -65,10 +65,22 @@ Here are some ideas to get you started:
 
   <br>
 
-  <br>
 
-<p align="center"> 
-  Visitor count  
-  <br>
-  <img src="https://profile-counter.glitch.me/l337quez/count.svg" />
-</p>
+## Open source Projects
+<table>
+  <tr>
+    <td align="center" valign="top" width="76">
+      <a href="https://l337quez.github.io/GNU-MAU/" target="_blank" rel="noopener noreferrer">
+        <img src="https://l337quez.github.io/GNU-MAU/assets/mau-logo-alpha.png" width="56" alt="GNU MAU Logo" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://l337quez.github.io/GNU-MAU/" target="_blank" rel="noopener noreferrer">GNU Mau</a></strong>
+      <sub> · Multipurpose Automation Utility · <i>Creado el 3 de enero de 2024</i></sub>
+      <br />
+      Herramienta de escritorio multiplataforma (Python, PySide6 y Mongita) orientada a ingenieros backend y DevOps. Centraliza credenciales, URLs y comandos con terminal integrada, listas TODO, notas en Markdown y diagramas interactivos basados en nodos.
+      <br />
+      <sub>Explora el proyecto en <a href="https://l337quez.github.io/GNU-MAU/" target="_blank" rel="noopener noreferrer"><code>l337quez.github.io/GNU-MAU</code></a></sub>
+    </td>
+  </tr>
+</table>
