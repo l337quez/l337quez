@@ -37,7 +37,7 @@
 
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,django,fastapi,angular,react,js,ts,py,kotlin,androidstudio" alt="Languages & Frameworks" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,django,fastapi,angular,react,astro,js,ts,py,kotlin,androidstudio" alt="Languages & Frameworks" />
   <br />
   <img src="https://skillicons.dev/icons?i=linux,nginx,aws,docker,cloudflare,bash,github,redis,mongodb,cassandra" alt="Backend & DevOps" />
 </p>
