@@ -17,8 +17,8 @@
 - I love contributing to open source projects and sharing.
 
 
-⭐️ From [L337quez](https://github.com/l337quez)
-🚀 Check out my [Portfolio] [Portfolio](https://ronaldl337.dev/portafolio/)
+⭐️ From [L337quez](https://github.com/l337quez)  
+🚀 Check out my [Portfolio](https://ronaldl337.dev/portafolio/)
 
 
 ## IA SKILLS
