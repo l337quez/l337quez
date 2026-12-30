@@ -18,7 +18,7 @@
 
 
 ⭐️ From [L337quez](https://github.com/l337quez)  
-🚀 Check out my [Portfolio](https://ronaldl337.dev/portafolio/)
+💼 Check out my [Portfolio](https://ronaldl337.dev/portafolio/)
 
 
 ## IA SKILLS
